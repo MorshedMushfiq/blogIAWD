@@ -28,7 +28,7 @@
 						<input name="image" class="form-control" type="file">
 					</div>
 					<div class="form-group">
-						<input class="btn btn-primary" type="submit" value="Sign Up">
+						<input class="btn btn-primary" type="submit" value="Add Post">
 					</div>
 				</form>
 			</div>
